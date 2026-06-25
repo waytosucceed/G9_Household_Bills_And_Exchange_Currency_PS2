@@ -1,0 +1,210 @@
+{
+  "heading": "G9_Currency Exchange",
+  "topics": [
+    {
+      "heading": "Currency Exchange",
+      "questions": [
+  
+  
+  {
+    "questionNo": 1,
+    "question": ["When travelling from your home country to a foreign country, you must convert your home currency into the foreign currency. This is done by multiplying your amount by the exchange rate. If the exchange rate is $1 = 0.85 Euros, how many Euros will you receive for $500?<br>You will receive ______ Euros."],
+    "input": [""],
+    "answer": ["425"]
+  },
+  {
+    "questionNo": 2,
+    "question": ["A tourist is travelling to Japan and wants to exchange $450. The bank's display board shows the exchange rate as $1 = 120 Yen. How many Yen will the tourist get?"],
+    "options": [
+      "54,000 Yen",
+      "5,400 Yen",
+      "540 Yen",
+      "3.75 Yen"
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": ["When you return from a trip, you must convert your leftover foreign currency back to your home currency. To do this, you use the unitary method and divide by the exchange rate. If $1 = 0.75 British Pounds, calculate how many dollars you would get back for 900 British Pounds.<br>You would receive $______."],
+    "input": [""],
+    "answer": ["1200"]
+  },
+  {
+    "questionNo": 4,
+    "question": ["An international student needs to convert 960 Canadian Dollars (CAD) back into US Dollars ($). The current exchange rate is $1 = 1.20 CAD. How much will the student receive in $?"],
+    "options": [
+      "$1,152.00",
+      "$800.00",
+      "$700.00",
+      "$900.00"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": ["Banks rarely exchange money for free; they usually apply a service charge. A visitor exchanged $2000 for Euros at an exchange rate of $1 = 0.85 Euros. The bank charged a flat fee, so the visitor only received 1650 Euros. Calculate the exact bank charge in Euros.<br>The bank charge was ______ Euros."],
+    "input": [""],
+    "answer": ["50"]
+  },
+  {
+    "questionNo": 6,
+    "question": ["A businesswoman wants to exchange $3000 into Australian Dollars (AUD). The exchange rate is $1 = 1.30 AUD. However, the exchange bureau charges a 3% commission on the final foreign currency amount. How many AUD will she actually walk away with?"],
+    "options": [
+      "3,900 AUD",
+      "3,850 AUD",
+      "3,783 AUD",
+      "4,017 AUD"
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "question": ["Sometimes you need to figure out the exchange rate yourself based on a transaction. If a customer handed the teller $600 and received exactly 450 British Pounds with zero commission charged, what was the exchange rate?"],
+    "options": [
+      "$1 = 0.70 Pounds",
+      "$1 = 0.75 Pounds",
+      "$1 = 1.33 Pounds",
+      "$1 = 1.25 Pounds"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": ["A digital nomad earns a salary in US Dollars ($) but is currently travelling through Japan. The exchange rate is $1 = 0.90 Euros, and 1 Euro = 150 Yen. If she wants to buy a meal that costs 5,400 Yen, how much will this cost her in US Dollars?"],
+    "options": [
+      "$30.00",
+      "$35.00",
+      "$40.00",
+      "$45.00"
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 9,
+    "question": ["A traveller leaves for Australia with $2000 and converts it all to AUD at an exchange rate of $1 = 1.40 AUD. During the trip, he spends exactly 2100 AUD. At the airport on the way home, he converts his remaining AUD back to US Dollars at the exact same exchange rate. How many US Dollars does he get back?"],
+    "options": [
+      "$400",
+      "$500",
+      "$700",
+      "$300"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": ["Currency rates fluctuate daily, allowing for profit or loss. On Monday, an investor exchanged $4000 for Euros when the rate was $1 = 0.90 Euros. By Friday, the Euro had strengthened, and the new rate was $1 = 0.75 Euros. If the investor exchanged all their Euros back into Dollars on Friday (with zero fees), what was their overall profit?"],
+    "options": [
+      "$600.00",
+      "$800.00",
+      "$900.00",
+      "$1,200.00"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": ["An online shopper is buying a luxury watch. It costs 360 British Pounds on a UK website, and $460 on a US website. If the current exchange rate is $1 = 0.72 Pounds, which website offers the cheaper deal, and by how much (in US Dollars)?"],
+    "options": [
+      "The UK site is cheaper by $40.",
+      "The US site is cheaper by $40.",
+      "The UK site is cheaper by $140.",
+      "The US site is cheaper by $140."
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": ["Two exchange bureaus offer different fee structures for converting $1000 into Japanese Yen ($1 = 140 Yen).<br>Bureau A: Charges a flat $15 administrative fee before exchanging the rest.<br>Bureau B: Charges zero administrative fee, but takes a 2% commission from the final Yen total.<br>Which bureau gives the customer more Yen, and exactly how much more?"],
+    "options": [
+      "Bureau A gives 700 more Yen.",
+      "Bureau B gives 700 more Yen.",
+      "Bureau A gives 2,100 more Yen.",
+      "Bureau B gives 2,100 more Yen."
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": ["Remember that answers involving money must always be strictly rounded to two decimal places. If $1 = 0.89 Pounds, how many Dollars will you receive in exchange for 600 Pounds?<br>You will receive $______."],
+    "input": [""],
+    "answer": ["674.16"]
+  },
+  {
+    "questionNo": 14,
+    "question": ["Working backwards: A tourist visited an exchange desk with a pocket full of US Dollars. The desk charged a strict flat fee of $20 per transaction. After the fee was deducted, the remaining Dollars were exchanged at a rate of $1 = 1.15 Euros. If the tourist walked away with exactly 690 Euros, how many US Dollars did they originally hand to the teller?"],
+    "options": [
+      "$600",
+      "$620",
+      "$793",
+      "$813"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": ["True or False: If the exchange rate is $1 = 1.25 CAD, it is mathematically correct to state that 1 CAD = $1.25."],
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 16,
+    "question": ["A software engineer in India is offered a remote job by an American company paying $6,000 per month. If the exchange rate is $1 = 83.20 Indian Rupees (INR), calculate her annual salary in INR.<br>Her annual salary is ______ INR."],
+    "input": [""],
+    "answer": ["5990400"]
+  },
+  {
+    "questionNo": 17,
+    "question": ["A bank display board above the foreign currency desk shows two different exchange rates for the Japanese Yen:<br>\"We Buy: 150 Yen\" and \"We Sell: 142 Yen\" (per $1).<br>A tourist changes $800 for his trip to Japan. When he returns, he has exactly 18,000 Yen left over and changes it back to US dollars at the same bank. Assuming the rates haven't changed, how many Dollars does he receive upon return?"],
+    "options": [
+      "$120.00",
+      "$126.76",
+      "$130.00",
+      "$142.00"
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 18,
+    "question": ["An Australian tourist exchanged $4,000 for Euros at an exchange bureau. The official exchange rate was $1 = 0.85 Euros. However, the bureau charged a percentage commission on the transaction. If the tourist ultimately received exactly 3,264 Euros, what was the percentage commission charged?<br>The bureau charged a ______% commission."],
+    "input": [""],
+    "answer": ["4"]
+  },
+  {
+    "questionNo": 19,
+    "question": ["On a trip to Switzerland, a traveller exchanged $5,000 for Swiss Francs (CHF) when the exchange rate was $1 = 0.92 CHF. During the holiday, she spent exactly 2,800 CHF. Upon returning to the airport, she exchanged what she had left back into US Dollars. However, the exchange rate had fluctuated and was now $1 = 0.75 CHF. How much did she receive in US Dollars?"],
+    "options": [
+      "$1,956.52",
+      "$2,200.00",
+      "$2,400.00",
+      "$2,650.00"
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 20,
+    "question": ["A travel agent organises a luxury holiday package. The total cost to the travel agent for booking the flights and hotels is $5,500. A Mexican tourist pays the travel agent exactly 120,000 Mexican Pesos for the package. If the exchange rate is $1 = 20 Pesos, calculate the pure profit made by the travel agent, expressed in Mexican Pesos.<br>The profit made by the agent was ______ Pesos."],
+    "input": [""],
+    "answer": ["10000"]
+  },
+  {
+    "questionNo": 21,
+    "question": ["When the exchange rate was $1 = 18 South African Rand, a businessman exchanged 27,000 Rand back into US Dollars at his local bank. The bank charged a flat administrative fee for this reverse transaction. If the businessman walked away with $1,460.00, what was the fee charged by the bank in US Dollars?"],
+    "options": [
+      "$20.00",
+      "$30.00",
+      "$40.00",
+      "$50.00"
+    ],
+    "answer": 2
+  }
+
+
+]
+
+
+    }
+  ]
+}
